@@ -1,0 +1,18 @@
+{
+    "QueueConfigurations": [
+        {
+            "QueueArn": "arn:aws:sqs:eu-west-2:202291439248:sf-snowpipe-AIDAS6GMCM2IOXG3DVZEU-sBt6bTr3gnOK0BnQbZYAEA",
+            "Events": ["s3:ObjectCreated:*"],
+            "Filter": {
+                "Key": {
+                    "FilterRules": [
+                        {
+                            "Name": "prefix",
+                            "Value": "deal_sheets/"
+                        }
+                    ]
+                }
+            }
+        }
+    ]
+}

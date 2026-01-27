@@ -1,0 +1,9 @@
+deal_id,deal_name,portfolio_company,sector,vintage_year,committed_capital_usd,invested_capital_usd,realized_value_usd,unrealized_value_usd,total_value_usd,irr_pct,moic,status,investment_date,last_updated
+TP-2024-001,Nordic Wind Holdings,Nordic Wind AS,Renewable Energy,2024,45000000,42500000,0,58750000,58750000,18.5,1.38,Active,2024-03-15,2025-12-31
+TP-2024-002,Baltic Solar Partners,SunGrid Baltic OÜ,Renewable Energy,2024,32000000,30000000,0,37200000,37200000,15.2,1.24,Active,2024-05-22,2025-12-31
+TP-2023-003,GreenPort Logistics,GreenPort BV,Sustainable Infrastructure,2023,55000000,55000000,12000000,62000000,74000000,22.8,1.35,Active,2023-08-10,2025-12-31
+TP-2023-004,CircularTech Industries,CircularTech GmbH,Circular Economy,2023,28000000,28000000,0,31500000,31500000,12.4,1.13,Active,2023-11-01,2025-12-31
+TP-2022-005,CleanWater Solutions,AquaPure Holdings,Water Treatment,2022,40000000,40000000,25000000,35000000,60000000,28.3,1.50,Active,2022-06-18,2025-12-31
+TP-2024-006,EV Charging Network,ChargePoint Nordic AB,Clean Transportation,2024,38000000,25000000,0,27500000,27500000,14.1,1.10,Active,2024-09-01,2025-12-31
+TP-2023-007,Sustainable Forestry Co,TimberGreen Ltd,Forestry & Carbon,2023,62000000,60000000,8000000,72000000,80000000,19.6,1.33,Active,2023-04-12,2025-12-31
+TP-2022-008,BioEnergy Partners,BioGas Europa AS,Bioenergy,2022,35000000,35000000,42000000,0,42000000,31.5,1.20,Realized,2022-02-28,2025-06-30
